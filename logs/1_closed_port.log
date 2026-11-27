@@ -1,0 +1,5 @@
+=== TASK 1: Closed port (TCP/Port) ===
+--- Port open ---
+HTTP/1.0 200 OK
+--- Port closed ---
+curl: (7) Failed to connect to localhost port 8080 after 0 ms: Could not connect to server

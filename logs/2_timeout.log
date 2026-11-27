@@ -1,0 +1,2 @@
+=== TASK 2: Blocked port / timeout (Firewall) ===
+curl: (28) Connection timed out after 5002 milliseconds

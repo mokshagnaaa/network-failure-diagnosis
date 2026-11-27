@@ -1,0 +1,7 @@
+=== TASK 5: HTTP errors ===
+--- 404 Not Found ---
+Status: 404
+--- 500 Server Error ---
+Status: 500
+--- 200 OK for comparison ---
+Status: 200

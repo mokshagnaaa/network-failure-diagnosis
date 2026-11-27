@@ -1,0 +1,13 @@
+=== TASK 4: TLS certificate failures ===
+--- Expired certificate ---
+curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)
+More details here: https://curl.se/docs/sslcerts.html
+
+--- Self-signed certificate ---
+curl: (60) SSL certificate OpenSSL verify result: self-signed certificate (18)
+More details here: https://curl.se/docs/sslcerts.html
+
+--- Wrong hostname ---
+curl: (60) SSL: no alternative certificate subject name matches target hostname 'wrong.host.badssl.com'
+More details here: https://curl.se/docs/sslcerts.html
+

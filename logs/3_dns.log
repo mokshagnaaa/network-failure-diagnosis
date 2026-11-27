@@ -1,0 +1,3 @@
+=== TASK 3: DNS failure ===
+curl: (6) Could not resolve host: nonexistent-domain-12345.com
+--- Working DNS for comparison ---
